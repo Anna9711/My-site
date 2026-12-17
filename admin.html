@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>写作后台 · 孙睿迎</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2307080a'/%3E%3Ctext x='50' y='68' font-size='52' font-family='monospace' fill='%235ef2c0' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="nav__brand" href="index.html">
+    <span class="nav__name">孙睿迎</span>
+    <span class="nav__en">Admin</span>
+  </a>
+  <nav class="nav__links">
+    <a href="index.html">首页</a>
+    <a href="notes.html">思考</a>
+  </nav>
+  <a class="nav__cta" href="index.html" target="_blank" rel="noopener">预览网站 ↗</a>
+</header>
+
+<main class="admin">
+  <div class="container">
+    <div class="admin__bar">
+      <h1>写作后台</h1>
+      <span class="status" id="status">未连接 GitHub</span>
+      <div class="spacer"></div>
+      <button class="btn btn--ghost btn--sm" id="btn-settings">设置</button>
+      <button class="btn btn--ghost btn--sm" id="btn-new">＋ 新建</button>
+      <button class="btn btn--primary btn--sm" id="btn-publish">保存并发布</button>
+    </div>
+
+    <div class="admin__grid">
+      <section class="panel">
+        <div class="panel__title"><span>文章列表</span><span id="list-count">0</span></div>
+        <div class="post-list" id="post-list"></div>
+      </section>
+
+      <section class="panel">
+        <div class="field">
+          <label for="f-title">标题</label>
+          <input id="f-title" placeholder="一句话说清你的判断">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-date">日期</label>
+            <input id="f-date" type="date">
+          </div>
+          <div class="field">
+            <label for="f-tags">标签（逗号分隔）</label>
+            <input id="f-tags" placeholder="具身智能, 商业模式">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-summary">摘要（列表页展示）</label>
+          <textarea id="f-summary" rows="2" placeholder="一句话，最好带结论"></textarea>
+        </div>
+        <div class="field">
+          <label for="f-body">正文</label>
+          <textarea id="f-body" class="code" placeholder="支持：&#10;## 二级标题&#10;**加粗**文字&#10;- 列表项&#10;> 引用&#10;```代码块```&#10;![图片](地址)"></textarea>
+        </div>
+        <div class="admin__actions">
+          <button class="btn btn--ghost btn--sm" id="btn-image">插入图片</button>
+          <button class="btn btn--ghost btn--sm" id="btn-duplicate">复制为新篇</button>
+          <button class="btn btn--danger btn--sm" id="btn-delete">删除这篇</button>
+          <input type="file" id="file-image" accept="image/*" hidden>
+        </div>
+        <p class="hint">
+          发布后约 1 分钟线上自动更新。图片会上传到 <code>assets/uploads/</code>。
+          正文用 Markdown 写，右边实时看效果。
+        </p>
+      </section>
+
+      <section class="panel preview-col">
+        <div class="panel__title"><span>实时预览</span><span id="preview-meta">PREVIEW</span></div>
+        <div class="preview" id="preview"></div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<!-- 设置弹窗 -->
+<div class="modal" id="modal">
+  <div class="modal__box">
+    <h3>连接你的 GitHub 仓库</h3>
+    <p class="hint">
+      填写一次，存在本机浏览器里，不会上传到别处。Token 需要有该仓库的
+      <code>Contents: Read and write</code> 权限。
+    </p>
+    <div class="field-row">
+      <div class="field">
+        <label for="c-owner">GitHub 用户名</label>
+        <input id="c-owner" placeholder="ruiyingsun">
+      </div>
+      <div class="field">
+        <label for="c-repo">仓库名</label>
+        <input id="c-repo" placeholder="my-site">
+      </div>
+    </div>
+    <div class="field">
+      <label for="c-branch">分支</label>
+      <input id="c-branch" placeholder="main" value="main">
+    </div>
+    <div class="field">
+      <label for="c-token">Personal Access Token</label>
+      <input id="c-token" type="password" placeholder="github_pat_..." autocomplete="off">
+    </div>
+    <div class="admin__actions">
+      <button class="btn btn--primary btn--sm" id="btn-save-cfg">保存并连接</button>
+      <button class="btn btn--ghost btn--sm" id="btn-close-modal">取消</button>
+      <button class="btn btn--ghost btn--sm" id="btn-logout">清除连接</button>
+    </div>
+    <p class="hint" id="cfg-hint"></p>
+  </div>
+</div>
+
+<script src="assets/js/markdown.js"></script>
+<script src="assets/js/admin.js"></script>
+</body>
+</html>
