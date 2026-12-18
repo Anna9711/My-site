@@ -1,0 +1,100 @@
+/* ===== 预览变体 C：石墨暖调 · 琥珀 ===== */
+:root {
+  --bg: #0b0a09;
+  --bg-soft: #12100d;
+  --panel: rgba(255, 255, 255, 0.03);
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.18);
+  --txt: #f3ece2;
+  --txt-2: #b6aca0;
+  --muted: #7d7469;
+  --accent: #ffb86b;
+  --accent-dim: rgba(255, 184, 107, 0.12);
+  --accent-line: rgba(255, 184, 107, 0.42);
+  --blue: #ff8a5b;
+  --radius: 22px;
+  --maxw: 1200px;
+}
+
+.bg-grid {
+  background-size: 92px 92px;
+  background-image: linear-gradient(rgba(255, 184, 107, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 184, 107, 0.045) 1px, transparent 1px);
+}
+
+.bg-glow {
+  background: radial-gradient(620px 420px at 78% -6%, rgba(255, 184, 107, 0.13), transparent 70%),
+    radial-gradient(700px 500px at 10% 4%, rgba(255, 138, 91, 0.08), transparent 72%);
+}
+
+.hero__glow {
+  background: radial-gradient(circle, rgba(255, 184, 107, 0.17), transparent 62%);
+}
+
+.hero__title {
+  font-weight: 600;
+  letter-spacing: -0.032em;
+}
+
+.hero__title-en {
+  color: #9a8f80;
+  letter-spacing: 0.36em;
+}
+
+.hero__lead strong::after {
+  background: rgba(255, 184, 107, 0.2);
+}
+
+.eyebrow .dot {
+  box-shadow: 0 0 0 4px rgba(255, 184, 107, 0.15);
+}
+
+.hero__card {
+  background: linear-gradient(165deg, rgba(255, 184, 107, 0.09), rgba(255, 255, 255, 0.012));
+  border-color: rgba(255, 184, 107, 0.18);
+}
+
+.card,
+.note-card {
+  background: linear-gradient(170deg, rgba(255, 255, 255, 0.045), rgba(255, 184, 107, 0.022));
+}
+
+.card:hover,
+.note-card:hover {
+  border-color: rgba(255, 184, 107, 0.34);
+  box-shadow: 0 28px 64px -36px rgba(255, 184, 107, 0.55);
+}
+
+.card__num {
+  color: var(--accent);
+}
+
+.btn--primary {
+  color: #1c1004;
+  background: linear-gradient(100deg, #ffc987, #ffa75a);
+  box-shadow: 0 8px 30px -12px rgba(255, 184, 107, 0.75);
+}
+
+.btn--primary:hover {
+  box-shadow: 0 14px 38px -12px rgba(255, 184, 107, 0.9);
+}
+
+.signal i {
+  background: linear-gradient(to top, rgba(255, 184, 107, 0.15), var(--accent));
+}
+
+.method__step:hover {
+  background: #191510;
+}
+
+.filter-tag.is-on {
+  color: #1c1004;
+}
+
+.tl-item:hover::before {
+  box-shadow: 0 0 0 5px rgba(255, 184, 107, 0.12);
+}
+
+.contact__mail:hover {
+  color: var(--accent);
+}
