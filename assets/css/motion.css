@@ -311,6 +311,12 @@
   font-weight: 600;
 }
 
+.hero__lead,
+.article__body p,
+.case__judge {
+  text-wrap: pretty;
+}
+
 .contact__meta a {
   color: var(--muted);
   letter-spacing: 0.12em;
