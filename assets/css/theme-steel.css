@@ -1,0 +1,111 @@
+/* ===== 预览变体 A：钢蓝 · 冷调精密工程感 ===== */
+:root {
+  --bg: #08090c;
+  --bg-soft: #0c0e14;
+  --panel: rgba(255, 255, 255, 0.03);
+  --line: rgba(255, 255, 255, 0.1);
+  --line-strong: rgba(255, 255, 255, 0.2);
+  --txt: #e7ebf2;
+  --txt-2: #9aa5b6;
+  --muted: #6b7688;
+  --accent: #6ea8ff;
+  --accent-dim: rgba(110, 168, 255, 0.12);
+  --accent-line: rgba(110, 168, 255, 0.4);
+  --blue: #a6c8ff;
+  --radius: 10px;
+  --maxw: 1120px;
+}
+
+.bg-grid {
+  background-size: 64px 64px;
+  background-image: linear-gradient(rgba(110, 168, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(110, 168, 255, 0.055) 1px, transparent 1px);
+}
+
+.bg-glow {
+  background: radial-gradient(560px 380px at 80% -8%, rgba(110, 168, 255, 0.16), transparent 70%),
+    radial-gradient(640px 460px at 8% 6%, rgba(166, 200, 255, 0.07), transparent 72%);
+}
+
+.hero__glow {
+  background: radial-gradient(circle, rgba(110, 168, 255, 0.15), transparent 62%);
+}
+
+.hero__title {
+  font-weight: 600;
+  letter-spacing: -0.045em;
+}
+
+.hero__title-en {
+  letter-spacing: 0.42em;
+  color: #7f8b9e;
+}
+
+.hero__lead strong::after {
+  background: rgba(110, 168, 255, 0.18);
+}
+
+.eyebrow .dot {
+  box-shadow: 0 0 0 4px rgba(110, 168, 255, 0.14);
+}
+
+.chip {
+  border-radius: 6px;
+  letter-spacing: 0.02em;
+}
+
+.btn {
+  border-radius: 8px;
+  letter-spacing: 0.04em;
+}
+
+.btn--primary {
+  color: #05101f;
+  box-shadow: 0 8px 30px -12px rgba(110, 168, 255, 0.7);
+}
+
+.nav__cta {
+  border-radius: 8px;
+}
+
+.hero__card,
+.card,
+.note-card,
+.method {
+  border-radius: 10px;
+}
+
+.card__num {
+  color: var(--accent);
+  letter-spacing: 0.24em;
+}
+
+.card:hover {
+  border-color: rgba(110, 168, 255, 0.32);
+  box-shadow: 0 24px 60px -34px rgba(110, 168, 255, 0.5);
+}
+
+.note-card:hover {
+  border-color: rgba(110, 168, 255, 0.3);
+  box-shadow: 0 26px 60px -38px rgba(110, 168, 255, 0.5);
+}
+
+.signal i {
+  background: linear-gradient(to top, rgba(110, 168, 255, 0.15), var(--accent));
+}
+
+.method__step:hover {
+  background: #0f1622;
+}
+
+.filter-tag.is-on {
+  color: #05101f;
+}
+
+.strip-item b {
+  letter-spacing: -0.03em;
+}
+
+.tl-item::before {
+  border-color: rgba(255, 255, 255, 0.24);
+}
