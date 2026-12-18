@@ -71,7 +71,8 @@
 
 .btn--primary {
   color: #1c1004;
-  background: linear-gradient(100deg, #ffc987, #ffa75a);
+  background-color: #ffb86b;
+  background-image: linear-gradient(100deg, #ffc987, #ffa75a);
   box-shadow: 0 8px 30px -12px rgba(255, 184, 107, 0.75);
 }
 
